@@ -1,4 +1,4 @@
-# To-Do List 📝
+# To-Do List
 A simple to-do list app I made using Python and Tkinter.
 I built this project to make a small desktop application where I can add tasks, view my pending tasks and delete them once I'm done.
 
